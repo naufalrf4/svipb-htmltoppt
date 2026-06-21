@@ -1,0 +1,60 @@
+<section class="slide">
+  <div class="pad">
+
+    <!-- Topbar -->
+    <div class="topbar reveal d1">
+      <div class="kicker">PPT Slide 7</div>
+      <div class="brand"><img src="assets/logo-svipb.png" alt="Sekolah Vokasi IPB" /></div>
+    </div>
+
+    <!-- Content grid: pie left, text right -->
+    <div class="reveal d2" style="flex:1;display:grid;grid-template-columns:1fr 1fr;gap:3cqw;align-items:center;padding-bottom:14cqh;min-height:0;">
+
+      <!-- LEFT: legend + pie chart -->
+      <div style="display:flex;flex-direction:column;align-items:center;gap:1.4cqh;">
+
+        <!-- Legend -->
+        <div style="display:flex;flex-wrap:wrap;gap:.6cqh 1.6cqw;justify-content:center;font-size:1.1cqw;color:var(--ink-soft);">
+          <span style="display:flex;align-items:center;gap:.4cqw;">
+            <span style="display:inline-block;width:1.1cqw;height:1.1cqw;border-radius:50%;background:#4472C4;flex-shrink:0;"></span>1st Qtr
+          </span>
+          <span style="display:flex;align-items:center;gap:.4cqw;">
+            <span style="display:inline-block;width:1.1cqw;height:1.1cqw;border-radius:50%;background:#ED7D31;flex-shrink:0;"></span>2nd Qtr
+          </span>
+          <span style="display:flex;align-items:center;gap:.4cqw;">
+            <span style="display:inline-block;width:1.1cqw;height:1.1cqw;border-radius:50%;background:#A5A5A5;flex-shrink:0;"></span>3rd Qtr
+          </span>
+          <span style="display:flex;align-items:center;gap:.4cqw;">
+            <span style="display:inline-block;width:1.1cqw;height:1.1cqw;border-radius:50%;background:#FFC000;flex-shrink:0;"></span>4th Qtr
+          </span>
+        </div>
+
+        <!-- Pie chart via conic-gradient -->
+        <!-- 1st Qtr 54% = 194.4deg | 2nd Qtr 26% = 93.6deg | 3rd Qtr 12% = 43.2deg | 4th Qtr 8% = 28.8deg -->
+        <div style="width:26cqw;height:26cqw;border-radius:50%;
+          background:conic-gradient(
+            #4472C4 0deg 194.4deg,
+            #ED7D31 194.4deg 288deg,
+            #A5A5A5 288deg 331.2deg,
+            #FFC000 331.2deg 360deg
+          );
+          box-shadow:0 4px 24px rgba(0,0,0,.15);">
+        </div>
+
+      </div>
+
+      <!-- RIGHT: subtitle + body -->
+      <div class="reveal d3" style="display:flex;flex-direction:column;gap:1.6cqh;">
+        <h2 style="color:var(--accent);font-size:2.4cqw;font-weight:700;line-height:1.25;">
+          Sub title of graphic material
+        </h2>
+        <p style="font-size:1.45cqw;color:var(--ink-soft);line-height:1.65;text-align:justify;">
+          Please complete with a detailed explanation of the data contained in the graph, including relevant analysis or interpretation based on research that has been conducted.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="foot-img reveal d5"><img src="assets/footer-2.png" alt="" /></div>
+  </div>
+</section>

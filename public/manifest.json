@@ -1,0 +1,16 @@
+{
+  "title": "IPB University | Sekolah Vokasi",
+  "theme": "ipb",
+  "footerLogo": "assets/logo-svipb.png",
+  "slides": [
+    "slides/01-cover.html",
+    "slides/layout-01.html",
+    "slides/layout-02.html",
+    "slides/layout-03.html",
+    "slides/layout-04.html",
+    "slides/layout-05.html",
+    "slides/layout-06.html",
+    "slides/layout-07.html",
+    "slides/12-closing.html"
+  ]
+}
