@@ -1,142 +1,132 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="HTML Slidedeck" width="100%" />
+# Template Slide Sekolah Vokasi IPB University
+
+<img src="./assets/banner.svg" alt="Template Slide Sekolah Vokasi IPB" width="100%" />
 
 <p>
-  <a href="#quickstart"><img src="https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white" alt="Vite"></a>
-  <a href="#quickstart"><img src="https://img.shields.io/badge/Tailwind-v4-38BDF8?logo=tailwindcss&logoColor=white" alt="Tailwind"></a>
-  <img src="https://img.shields.io/badge/License-MIT-1E3A8A" alt="MIT">
-  <img src="https://img.shields.io/badge/PDF-A4%20Landscape-3B82F6" alt="PDF export">
+  <img src="https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Tailwind-v4-38BDF8?logo=tailwindcss&logoColor=white" alt="Tailwind">
+  <img src="https://img.shields.io/badge/PDF-16%3A9-003087" alt="PDF 16:9">
+  <img src="https://img.shields.io/badge/License-MIT-CC006E" alt="MIT">
 </p>
 
-<h3>Write slides as HTML. Present them. Export one page per slide.</h3>
+<h3>Tulis slide sebagai HTML. Presentasikan. Ekspor satu halaman per slide.</h3>
 
-<p>A modular deck template where every slide is a small HTML fragment, the design lives in CSS tokens, and a single manifest controls the running order.</p>
+<p>Template deck modular bergaya resmi Sekolah Vokasi IPB University. Setiap slide adalah fragmen HTML kecil, desain hidup di token CSS, dan satu manifest mengatur urutan slide.</p>
 
 </div>
 
 ---
 
-## Why this exists
+## Tentang template ini
 
-Most slide tools trade control for convenience. You fight a WYSIWYG editor, themes are locked behind menus, and version control is hopeless. This template flips that. Slides are plain HTML you can diff in git, the design system is a handful of CSS variables, and presenting or exporting to PDF needs no extra tooling.
+Template ini mengikuti panduan visual PowerPoint Sekolah Vokasi IPB University: font Arial, palet warna resmi (hitam, biru tua `#003087`, magenta `#CC006E`), footer strip gradien khas IPB, cover berfoto kampus, dan halaman penutup navy penuh. Dibuat untuk sidang, seminar, dan presentasi akademik yang butuh tampilan konsisten dengan identitas institusi.
 
-It is built for people who already think in markup and want their decks to live next to their code.
+Slide ditulis sebagai HTML biasa yang bisa di-diff di git, sistem desainnya hanya sekumpulan variabel CSS, dan untuk presentasi atau ekspor PDF tidak butuh tooling tambahan.
 
-## What you get
+## Yang kamu dapat
 
-- **Data-driven slides.** One fragment per slide in `public/slides`, ordered by `public/manifest.json`. Reorder a deck by editing one array.
-- **Present mode.** Fullscreen, scroll locked, arrow-key navigation, per-slide reveal animations that re-trigger on each visit.
-- **Print to PDF.** `Ctrl+P` produces one A4 landscape page per slide. No screenshots, no stitching.
-- **Themeable in seconds.** Three themes ship in `tokens.css`. Swap one word in the manifest or add your own palette.
-- **Tailwind v4 under the hood.** Components are defined with `@apply` against design tokens, so utilities and the design system stay in sync.
-- **No runtime dependencies in the deck.** Fonts and icons are bundled locally. Nothing phones home.
+- **Slide berbasis data.** Satu fragmen per slide di `public/slides`, diurutkan oleh `public/manifest.json`. Ubah urutan deck cukup dengan mengedit satu array.
+- **Branding IPB siap pakai.** Logo Sekolah Vokasi, foto kampus cover, dan enam variasi footer strip resmi sudah terpasang.
+- **Mode presentasi.** Fullscreen, scroll terkunci, navigasi panah, animasi reveal per slide yang memutar ulang tiap kunjungan.
+- **Ekspor PDF 16:9.** `Ctrl+P` menghasilkan satu halaman per slide dalam rasio 16:9. Tanpa screenshot, tanpa jahit manual.
+- **Theme dalam hitungan detik.** Theme `ipb` siap pakai di `tokens.css`. Ganti satu kata di manifest atau tambah palet sendiri.
+- **Tailwind v4.** Komponen didefinisikan dengan `@apply` terhadap token desain, jadi utilitas dan sistem desain selalu sinkron.
 
-## Quickstart
+## Mulai cepat
 
 ```bash
-git clone https://github.com/naufalrf4/html-slidedeck.git
-cd html-slidedeck
+git clone https://github.com/naufalrf4/svipb-htmltoppt.git
+cd svipb-htmltoppt
 npm install
 npm run dev
 ```
 
-Open the URL Vite prints (default `http://localhost:5173`). Edit any file in `public/slides` and the page reloads instantly.
+Buka URL yang dicetak Vite (default `http://localhost:5173`). Edit file mana pun di `public/slides` dan halaman langsung reload.
 
 ```bash
-npm run build     # bundle to dist/
-npm run preview   # serve the production build locally
+npm run build     # bundle ke dist/
+npm run preview   # serve hasil build secara lokal
 ```
 
-## Project structure
+## Struktur proyek
 
 ```
-html-slidedeck/
-├─ index.html              entry shell, loads the engine
-├─ vite.config.js          Vite + Tailwind plugin
+svipb-htmltoppt/
+├─ index.html              shell entry, memuat engine
+├─ vite.config.js          Vite + plugin Tailwind
 ├─ public/
-│  ├─ manifest.json        deck title, theme, slide order
-│  ├─ icons.svg            shared SVG icon sprite
-│  └─ slides/              one HTML fragment per slide
+│  ├─ manifest.json        judul deck, theme, urutan slide
+│  ├─ icons.svg            sprite ikon SVG bersama
+│  ├─ assets/              logo, foto kampus, footer strip
+│  └─ slides/              satu fragmen HTML per slide
 ├─ src/
-│  ├─ main.js             loader, reveal, present mode, nav
-│  ├─ main.css            Tailwind entry + font and token imports
+│  ├─ main.js             loader, reveal, present mode, navigasi
+│  ├─ main.css            entry Tailwind + import token
 │  └─ styles/
-│     ├─ tokens.css       design tokens, themes, Tailwind @theme
-│     └─ components.css   base layer and component classes via @apply
+│     ├─ tokens.css       token desain, theme IPB, Tailwind @theme
+│     └─ components.css   layer base & kelas komponen via @apply
 └─ assets/
-   └─ banner.svg          README artwork
+   └─ banner.svg          artwork README
 ```
 
-## Add a slide
+## Susunan slide
 
-1. Create `public/slides/14-myslide.html` with a `.slide` section:
+| Slide | File | Isi |
+| --- | --- | --- |
+| 1 | `01-cover.html` | Cover: foto kampus, logo, judul, info penyusun, footer strip |
+| 2-12 | `layout-01.html` … `layout-11.html` | Kanvas kosong: topbar (logo + nomor) + footer strip |
+| 13 | `12-closing.html` | Penutup: latar navy penuh, ucapan terima kasih, info nama/tanggal |
+
+Slide `layout-01` sampai `layout-11` sengaja dikosongkan sebagai kanvas. Isi dengan layout dan komponen yang tersedia sesuai kebutuhan materi.
+
+## Tambah konten ke slide
+
+Setiap `layout-N.html` punya kerangka berikut:
 
 ```html
 <section class="slide">
   <div class="pad">
     <div class="topbar reveal d1">
-      <div class="kicker">Section</div>
-      <div class="num">14</div>
+      <div class="brand"><img src="assets/logo-svipb.png" alt="Sekolah Vokasi IPB" /></div>
+      <div class="num"><span data-pagenum></span></div>
     </div>
-    <div class="l-split">
-      <div class="col">
-        <h2 class="reveal d2">Your heading</h2>
-        <p class="lead reveal d3">Supporting copy for the point you are making.</p>
-      </div>
-      <div class="col reveal d4">
-        <div class="tile"><h3>Detail</h3><p>Short explanation.</p></div>
-      </div>
-    </div>
-    <div class="foot reveal d5">
-      <span>ACME</span>
-      <span class="pg" data-pagenum></span>
-    </div>
+    <div class="foot-img reveal d5"><img src="assets/footer-1.png" alt="" /></div>
   </div>
 </section>
 ```
 
-2. Register it in `public/manifest.json` wherever it should appear in the order.
+Isi area di antara `topbar` dan `foot-img` dengan layout pilihanmu. Nomor halaman terisi otomatis lewat atribut `data-pagenum`. Kelas `reveal` plus `d1` sampai `d8` mengatur animasi masuk bertahap.
 
-Page numbers fill in automatically through the `data-pagenum` attribute. The `reveal` plus `d1` to `d8` classes stagger the entrance animation.
+## Layout dan komponen
 
-## Build it with AI
+Layout menentukan kerangka slide: `l-cover`, `l-split`, `l-grid`, `l-statrow`, `l-timeline`, `l-divider`, `l-agenda`, `l-steps`, `l-compare`, `l-quote`, `l-qna`, `l-table`, `l-media`.
 
-This template is designed to be driven by an AI coding agent. The repository ships with an [AGENTS.md](./AGENTS.md) that teaches an agent the structure, the rules, and the prompting recipes, so you can describe slides in plain language and let the agent write the markup.
+Komponen mengisinya: `stat`, `tile`, `infocard`, `agenda-item`, `step`, `node`, `badge`, `tier`, `phase`, `chip`, `iconchip`, `quote-text`, `compare-col`, `dtable`, `imgph`.
 
-A [CLAUDE.md](./CLAUDE.md) is also included for Claude based tools. It simply points at the same guide, so both pick up identical instructions.
-
-Once an agent has read the guide, prompts like these work well:
-
-- "Add an l-steps slide titled Rollout with four steps."
-- "In [public/slides/04-stat.html](./public/slides/04-stat.html), change the three stats to 98, 12, and 4."
-- "Add a theme called slate with a cool gray surface and a blue primary."
-- "Make the cover headline shorter and swap the chips for two badges."
-
-The agent keeps to the design tokens and component classes, so AI generated slides match the rest of the deck instead of drifting into one-off styles.
-
-## Layouts and components
-
-Layouts set the slide skeleton: `l-cover`, `l-split`, `l-grid`, `l-statrow`, `l-timeline`, `l-divider`, `l-agenda`, `l-steps`, `l-compare`, `l-quote`, `l-qna`, `l-table`, `l-media`.
-
-Components fill them in: `stat`, `tile`, `infocard`, `agenda-item`, `step`, `node`, `badge`, `tier`, `phase`, `chip`, `iconchip`, `quote-text`, `compare-col`, `dtable`, `imgph`.
-
-Everything is sized in container-query units, so type and spacing scale with the slide rather than the viewport. A slide looks identical in the gallery, in present mode, and on the printed page.
+Semua diukur dalam unit container-query, jadi tipografi dan spasi ikut skala slide, bukan viewport. Slide tampil identik di galeri, di mode presentasi, dan di hasil cetak.
 
 ## Theming
 
-Themes are blocks of CSS variables in `src/styles/tokens.css`, exposed to Tailwind through `@theme`. To switch, set the theme name in the manifest:
+Theme adalah blok variabel CSS di `src/styles/tokens.css`, diekspos ke Tailwind lewat `@theme`. Untuk ganti, set nama theme di manifest:
 
 ```json
-{ "title": "My Deck", "theme": "midnight" }
+{ "title": "Deck Saya", "theme": "ipb" }
 ```
 
-Three ship by default: `light` (navy on white), `midnight` (dark), and `editorial` (warm paper). To create your own, copy a `[data-theme="..."]` block, rename it, and adjust the palette. Because components reference tokens through Tailwind utilities like `bg-surface` and `text-primary`, one block restyles the entire deck.
+Theme `ipb` memakai palet resmi Sekolah Vokasi. Untuk membuat sendiri, salin blok `[data-theme="..."]`, ganti nama, lalu sesuaikan paletnya. Karena komponen merujuk token lewat utilitas Tailwind seperti `bg-surface` dan `text-primary`, satu blok cukup untuk menata ulang seluruh deck.
 
-## Export to PDF
+## Ekspor ke PDF
 
-Press `Ctrl+P` (or `Cmd+P`) and choose Save as PDF. The print stylesheet forces A4 landscape and one slide per page, hides the toolbar, and flattens animations so every slide prints fully revealed. For best results, enable Background graphics in the print dialog.
+Tekan `Ctrl+P` (atau `Cmd+P`) lalu pilih Save as PDF. Stylesheet cetak memaksa rasio 16:9 satu slide per halaman, menyembunyikan toolbar, dan meratakan animasi agar setiap slide tercetak penuh. Untuk hasil terbaik, aktifkan Background graphics di dialog cetak.
 
-## License
+## Dibuat dengan AI
 
-MIT. Use it for anything, including commercial work. See [LICENSE](./LICENSE).
+Template ini dirancang untuk didorong oleh AI coding agent. Repositori menyertakan [AGENTS.md](./AGENTS.md) yang mengajarkan agen struktur, aturan, dan resep prompting, jadi kamu bisa mendeskripsikan slide dalam bahasa biasa dan biarkan agen menulis markup-nya.
+
+[CLAUDE.md](./CLAUDE.md) juga disertakan untuk tool berbasis Claude. Keduanya menunjuk ke panduan yang sama.
+
+## Lisensi
+
+MIT. Pakai untuk apa saja, termasuk pekerjaan komersial. Lihat [LICENSE](./LICENSE).

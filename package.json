@@ -1,9 +1,9 @@
 {
-  "name": "html-slidedeck",
+  "name": "svipb-htmltoppt",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Modular, data-driven HTML slide deck template with present mode and one-slide-per-page A4 landscape export.",
+  "description": "Template slide HTML Sekolah Vokasi IPB University. Modular, data-driven, present mode, dan ekspor PDF 16:9 satu slide per halaman.",
   "license": "MIT",
   "scripts": {
     "dev": "vite",
@@ -14,9 +14,5 @@
     "@tailwindcss/vite": "^4.3.1",
     "tailwindcss": "^4.3.1",
     "vite": "^8.0.16"
-  },
-  "dependencies": {
-    "@fontsource/plus-jakarta-sans": "^5.2.8",
-    "@fontsource/space-grotesk": "^5.2.10"
   }
 }
